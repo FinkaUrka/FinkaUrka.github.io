@@ -1,0 +1,22 @@
+{
+  "frameW": 46,
+  "frameH": 54,
+  "anchor": [
+    23,
+    52
+  ],
+  "facing": "right",
+  "actions": {
+    "idle": {
+      "frames": 12,
+      "fps": 4,
+      "loop": true
+    },
+    "walk": {
+      "frames": 12,
+      "fps": 12,
+      "loop": true
+    }
+  },
+  "body": 48
+}

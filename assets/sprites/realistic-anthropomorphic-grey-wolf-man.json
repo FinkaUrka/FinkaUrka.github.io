@@ -1,0 +1,17 @@
+{
+  "frameW": 40,
+  "frameH": 54,
+  "anchor": [
+    20,
+    52
+  ],
+  "facing": "right",
+  "actions": {
+    "walk": {
+      "frames": 6,
+      "fps": 10,
+      "loop": true
+    }
+  },
+  "body": 48
+}

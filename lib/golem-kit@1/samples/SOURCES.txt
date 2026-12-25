@@ -1,0 +1,14 @@
+Сэмплы музыки v2 набора Golem (music2.js). Собраны скриптом scripts/golem-music2-samples.mjs.
+
+1. VSCO 2 Community Edition, Versilian Studios (Sam Gossner), github.com/sgossner/VSCO-2-CE
+   Лицензия CC0 1.0 (общественное достояние): можно в коммерческих играх, менять, без указания автора.
+   Отсюда: violin, violins, pizz, celloSpic, cellos, bassPizz, horn, trumpet, timpani.
+
+2. Versilian Community Sample Library (VCSL), Versilian Studios, github.com/sgossner/VCSL
+   Лицензия CC0 1.0, то же самое.
+   Отсюда: clap, hat, ohat, snare, bdrum, frame, frameHi, tamb, cymbal, harpsichord, harp, recorder, psaltery.
+
+3. Свои (синтез набора, без чужих записей): kick808, bass808, cowbell, choir, riser.
+
+Обработка: моно 44,1 кГц, тишина в начале срезана, длина ограничена, громкость нот выровнена,
+у тянущихся петля с перекрёстным затуханием (точки в bank.json), MP3 VBR.
